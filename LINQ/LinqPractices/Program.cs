@@ -9,7 +9,42 @@ var employees = new List<Employee>
     new Employee(5, "Vikas", "HR", 30000),
     new Employee(6, "Sneha", "IT", 75000)
 };
+//find all employees whose salary is greater than 40000
 
+var highSalaryEmployees = employees.Where(e => e.Salary > 40000).ToList();
+
+foreach (var employee in highSalaryEmployees)
+{
+    Console.WriteLine($"{employee.Name} - {employee.Salary}");
+}
+
+var itEmployees = employees.Where(e => e.Department == "IT").ToList();
+
+foreach (var employee in itEmployees)
+{
+    Console.WriteLine($"{employee.Name} - {employee.Department}");
+}
+
+var emp = employees.Select(e => e.Name).ToList();
+foreach (var name in emp)
+{
+    Console.WriteLine(name);
+}
+
+var employeesWithHighSalary = employees.OrderByDescending
+(e => e.Salary).ToList();
+
+foreach (var employee in employeesWithHighSalary)
+{
+    Console.WriteLine($"{employee.Name} - {employee.Salary}");
+}
+
+// find the employee with the highest salary
+var highestSalaryEmployee = employees.OrderByDescending(e => e.Salary).FirstOrDefault();
+if (highestSalaryEmployee != null)
+{
+    Console.WriteLine($"{highestSalaryEmployee.Name} - {highestSalaryEmployee.Salary}");
+}
 public class Employee
 {
     public int Id { get; set; }
@@ -25,3 +60,4 @@ public class Employee
         Salary = salary;
     }
 }
+

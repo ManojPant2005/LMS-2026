@@ -1,0 +1,17 @@
+D:\Manoj\Learn\NET\LMS-2026\LINQ\LinqPractices\bin\Debug\net11.0\LinqPractices.exe
+D:\Manoj\Learn\NET\LMS-2026\LINQ\LinqPractices\bin\Debug\net11.0\LinqPractices.deps.json
+D:\Manoj\Learn\NET\LMS-2026\LINQ\LinqPractices\bin\Debug\net11.0\LinqPractices.runtimeconfig.json
+D:\Manoj\Learn\NET\LMS-2026\LINQ\LinqPractices\bin\Debug\net11.0\LinqPractices.runtimeconfig.dev.json
+D:\Manoj\Learn\NET\LMS-2026\LINQ\LinqPractices\bin\Debug\net11.0\LinqPractices.dll
+D:\Manoj\Learn\NET\LMS-2026\LINQ\LinqPractices\bin\Debug\net11.0\LinqPractices.pdb
+D:\Manoj\Learn\NET\LMS-2026\LINQ\LinqPractices\obj\Debug\net11.0\LinqPractices.GeneratedMSBuildEditorConfig.editorconfig
+D:\Manoj\Learn\NET\LMS-2026\LINQ\LinqPractices\obj\Debug\net11.0\LinqPractices.AssemblyInfoInputs.cache
+D:\Manoj\Learn\NET\LMS-2026\LINQ\LinqPractices\obj\Debug\net11.0\LinqPractices.AssemblyInfo.cs
+D:\Manoj\Learn\NET\LMS-2026\LINQ\LinqPractices\obj\Debug\net11.0\LinqPractices.csproj.CoreCompileInputs.cache
+D:\Manoj\Learn\NET\LMS-2026\LINQ\LinqPractices\obj\Debug\net11.0\LinqPractices.sourcelink.json
+D:\Manoj\Learn\NET\LMS-2026\LINQ\LinqPractices\obj\Debug\net11.0\LinqPractices.dll
+D:\Manoj\Learn\NET\LMS-2026\LINQ\LinqPractices\obj\Debug\net11.0\refint\LinqPractices.dll
+D:\Manoj\Learn\NET\LMS-2026\LINQ\LinqPractices\obj\Debug\net11.0\LinqPractices.pdb
+D:\Manoj\Learn\NET\LMS-2026\LINQ\LinqPractices\obj\Debug\net11.0\LinqPractices.genruntimeconfig.cache
+D:\Manoj\Learn\NET\LMS-2026\LINQ\LinqPractices\obj\Debug\net11.0\ref\LinqPractices.dll
+D:\Manoj\Learn\NET\LMS-2026\LINQ\LinqPractices\obj\Debug\net11.0\LinqPrac.A946C8F7.Up2Date
